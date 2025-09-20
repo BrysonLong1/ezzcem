@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+duckdb
+pandas
+python-dotenv
+prefect
+dbt-core
+dbt-duckdb
+

@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: crm-ui
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: crm-ui
+  template:
+    metadata:
+      labels:
+        app: crm-ui
+    spec:
+      containers:
+      - name: crm-ui
+        image: crm-ui:latest
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: crm-ui
+spec:
+  selector:
+    app: crm-ui
+  ports:
+    - port: 80
+      targetPort: 80
+      protocol: TCP
+  type: LoadBalancer

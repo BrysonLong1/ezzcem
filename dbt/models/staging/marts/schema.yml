@@ -1,0 +1,121 @@
+version: 2
+
+models:
+  - name: mart_acq_daily
+    columns:
+      - name: day
+        tests: [not_null]
+      - name: source
+        tests: [not_null]
+      - name: impressions
+        tests: [not_null]
+      - name: ctr
+        tests: []
+      - name: cpc
+        tests: []
+      - name: cpm
+        tests: []
+
+  - name: mart_conv_daily
+    columns:
+      - name: day
+        tests: [not_null]
+      - name: clicks
+        tests: [not_null]
+      - name: cvr
+        tests: []
+
+  - name: mart_rev_daily
+    columns:
+      - name: day
+        tests: [not_null]
+      - name: revenue
+        tests: []
+      - name: roas
+        tests: []
+      - name: roi
+        tests: []
+      - name: aov
+        tests: []
+
+  - name: mart_retention_daily
+    columns:
+      - name: day
+        tests: [not_null]
+      - name: buyers_today
+        tests: []
+      - name: revenue_today
+        tests: []
+      - name: active_customers_30d
+        tests: []
+      - name: active_yesterday
+        tests: []
+      - name: churn_rate_daily
+        tests: []
+      - name: cohort_month
+        tests: []
+      - name: cohort_avg_cum_ltv
+        tests: []
+
+  - name: is_income_statement
+    columns:
+      - name: ym
+        tests: [not_null]
+      - name: revenue
+        tests: []
+      - name: expense
+        tests: []
+      - name: ebitda
+        tests: []
+
+  - name: bs_balance_sheet
+    columns:
+      - name: assets
+        tests: []
+      - name: liabilities
+        tests: []
+      - name: equity
+        tests: []
+
+  - name: cf_cash_flow
+    columns:
+      - name: ym
+        tests: [not_null]
+      - name: operating_in
+        tests: []
+      - name: operating_out
+        tests: []
+      - name: net_change
+        tests: []
+
+  - name: unit_economics
+    columns:
+      - name: ym
+        tests: [not_null]
+      - name: spend
+        tests: []
+      - name: new_buyers
+        tests: []
+      - name: cac
+        tests: []
+      - name: avg_ltv
+        tests: []
+      - name: ltv_to_cac
+        tests: []
+
+  - name: variance_vs_forecast
+    columns:
+      - name: ym
+        tests: [not_null]
+      - name: revenue
+        tests: []
+      - name: f_rev
+        tests: []
+      - name: rev_var
+        tests: []
+      - name: expense
+        tests: []
+      - name: f_opex
+        tests: []
+      - name: opex_var
+        tests: []

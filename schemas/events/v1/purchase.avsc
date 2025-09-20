@@ -1,0 +1,17 @@
+{
+  "type":"record","name":"Purchase","namespace":"ezz.events.v1",
+  "fields":[
+    {"name":"event_id","type":"string"},
+    {"name":"ts","type":{"type":"long","logicalType":"timestamp-millis"}},
+    {"name":"source","type":"string"},
+    {"name":"user_id","type":"string"},
+    {"name":"order_id","type":"string"},
+    {"name":"revenue","type":"double"},
+    {"name":"cost_of_goods","type":["null","double"],"default":null},
+    {"name":"currency","type":["null","string"],"default":"USD"},
+    {"name":"campaign_id","type":["null","string"],"default":null},
+    {"name":"adset_id","type":["null","string"],"default":null},
+    {"name":"creative_id","type":["null","string"],"default":null},
+    {"name":"ctx","type":["null",{"type":"map","values":"string"}],"default":null}
+  ]
+}

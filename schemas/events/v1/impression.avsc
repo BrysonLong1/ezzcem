@@ -1,0 +1,15 @@
+{
+  "type":"record","name":"Impression","namespace":"ezz.events.v1",
+  "fields":[
+    {"name":"event_id","type":"string"},
+    {"name":"ts","type":{"type":"long","logicalType":"timestamp-millis"}},
+    {"name":"source","type":"string"},
+    {"name":"campaign_id","type":"string"},
+    {"name":"adset_id","type":["null","string"],"default":null},
+    {"name":"creative_id","type":"string"},
+    {"name":"user_id","type":["null","string"],"default":null},
+    {"name":"cost","type":["null","double"],"default":null},
+    {"name":"frequency","type":["null","int"],"default":null},
+    {"name":"ctx","type":["null",{"type":"map","values":"string"}],"default":null}
+  ]
+}

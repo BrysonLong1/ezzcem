@@ -1,0 +1,7 @@
+ezz_crm:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "ezz.duckdb"
+      threads: 4

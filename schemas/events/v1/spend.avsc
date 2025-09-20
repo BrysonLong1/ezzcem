@@ -1,0 +1,13 @@
+{
+  "type":"record","name":"Spend","namespace":"ezz.events.v1",
+  "fields":[
+    {"name":"event_id","type":"string"},
+    {"name":"ts","type":{"type":"long","logicalType":"timestamp-millis"}},
+    {"name":"source","type":"string"},
+    {"name":"campaign_id","type":"string"},
+    {"name":"adset_id","type":["null","string"],"default":null},
+    {"name":"creative_id","type":["null","string"],"default":null},
+    {"name":"spend","type":"double"},
+    {"name":"currency","type":["null","string"],"default":"USD"}
+  ]
+}
